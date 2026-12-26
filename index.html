@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeadlineMate | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">📚 DeadlineMate</div>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#add-task">Add Deadline</a>
+            <a href="#tasks">My Tasks</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard" class="welcome">
+            <h1>Welcome to DeadlineMate!</h1>
+            <p>Complete all your assignments on time with no hassle of looking across multiple platform.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+        </section>
+
+        <section id="add-task" class="panel">
+            <h2>Add Academic Tasks</h2>
+
+            <form id="taskForm">
+                <label for="taskName">Task Name</label>
+                <input type="text" id="taskName"
+                    placeholder="e.g. Java Assignment" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject"
+                    placeholder="e.g. Programming" required>
+
+                <label for="taskType">Task Type</label>
+                <select id="taskType">
+                    <option>Assignment</option>
+                    <option>Project</option>
+                    <option>Examination</option>
+                    <option>Practical</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="deadline">Submission Date</label>
+                <input type="date" id="deadline" required>
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                </select>
+
+                <button type="submit">Add Deadline</button>
+            </form>
+        </section>
+
+        <section id="tasks" class="panel">
+            <h2>My Academic Tasks</h2>
+            <div id="taskList">
+                <p class="empty">No tasks added yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>DeadlineMate © 2026 | Academic Deadline Reminder System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
